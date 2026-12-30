@@ -23,4 +23,4 @@ npm run dev
 - 全文搜索 `POST /search`
 - RAG 问答 `POST /ai/chat`、仅检索 `POST /rag/search`
 - 图谱检索 / 实体 / 关系
-- 用户、角色权限、团队、审核工作台
+- 用户、角色权限、团队、审核工作台!
